@@ -21,7 +21,7 @@ Features
 
 Live Website
 
-"Visit My Portfolio" (https://amankumarimt64-netizen.github.io/personal-portfolio/)
+"Visit My Portfolio" (https://github.com/amankumariimt64-netizen/personal-portfolio/tree/main)
 
 Author
 
